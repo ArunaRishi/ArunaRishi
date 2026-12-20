@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" fill="none" role="img" aria-label="3D GitHub Contribution Graph placeholder — run GitHub Action to populate live commits">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="960" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#13251E" />
+    </linearGradient>
+    <linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5DFA4" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="198" rx="16" fill="url(#cardBg)" stroke="#244839" stroke-width="1.5" />
+  <!-- Stylized isometric 3D emerald towers -->
+  <g transform="translate(360, 42)">
+    <polygon points="36,36 60,24 84,36 60,48" fill="url(#topFace)" />
+    <polygon points="36,36 60,48 60,96 36,84" fill="#215A42" />
+    <polygon points="84,36 60,48 60,96 84,84" fill="#153A2B" />
+
+    <polygon points="96,12 120,0 144,12 120,24" fill="url(#topFace)" />
+    <polygon points="96,12 120,24 120,96 96,84" fill="#2B7355" />
+    <polygon points="144,12 120,24 120,96 144,84" fill="#1B4B37" />
+
+    <polygon points="156,28 180,16 204,28 180,40" fill="url(#topFace)" />
+    <polygon points="156,28 180,40 180,96 156,84" fill="#215A42" />
+    <polygon points="204,28 180,40 180,96 204,84" fill="#153A2B" />
+  </g>
+  <text x="480" y="168" text-anchor="middle" fill="#CBE3D6" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
+    3D Contribution Graph siap aktif — jalankan workflow "Generate 3D Contribution Graph" di tab Actions GitHub
+  </text>
+</svg>
