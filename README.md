@@ -24,7 +24,7 @@
 
 - Building full-stack web & mobile applications with clean architecture and practical UI craftsmanship.
 - Focused on **Quality Assurance & Application Security** before applications go live (SAST, vulnerability scanning, E2E browser testing, and endpoint threat hunting).
-- Creator of **[E-Perpus](https://github.com/ArunaRishi/E-Perpus)** (Digital Library with 3D WebGL UI & Gemini AI Assistant) and **[QA-Security-Toolkitt](https://github.com/ArunaRishi/QA-Security-Toolkit)**.
+- Creator of **[E-Perpus](https://github.com/ArunaRishi/E-Perpus)** (Digital Library with 3D WebGL UI & Gemini AI Assistant) and **[QA-Security-Toolkit](https://github.com/ArunaRishi/QA-Security-Toolkit)**.
 - Reach me directly at **[ariefsujatmiko0309@gmail.com](mailto:ariefsujatmiko0309@gmail.com)** or connect via LinkedIn & Instagram above.
 
 ---
@@ -67,7 +67,7 @@
 | Project | Description | Primary Stack |
 | :--- | :--- | :--- |
 | **[E-Perpus](https://github.com/ArunaRishi/E-Perpus)** | Sistem E-Perpustakaan Kejaksaan Negeri Takalar dengan tema 3D WebGL, sirkulasi QR Code, dan asisten AI JaMiLa | Next.js, TypeScript, Supabase, Three.js, Gemini AI |
-| **[QA-Security-Toolkitt](https://github.com/ArunaRishi/QA-Security-Toolkit)** | Toolkit QA & keamanan untuk mendeteksi celah aplikasi sebelum live di produksi | Python, Selenium, Trivy, Semgrep |
+| **[QA-Security-Toolkit](https://github.com/ArunaRishi/QA-Security-Toolkit)** | Toolkit QA & keamanan untuk mendeteksi celah aplikasi sebelum live di produksi | Python, Selenium, Trivy, Semgrep |
 | **[E-Tik](https://github.com/ArunaRishi/E-Tik)** | Aplikasi Kartu TIK Digital untuk kebutuhan pengelolaan data intelijen | PHP, MySQL |
 
 ---
